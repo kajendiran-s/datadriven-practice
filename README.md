@@ -47,7 +47,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-09-09 |
 | [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-09-08 |
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-09-08 |
-| [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-09-07 |
+| [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Easy | 2026-09-07 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Easy | 2026-09-07 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Hard | 2026-09-06 |
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Medium | 2026-09-06 |

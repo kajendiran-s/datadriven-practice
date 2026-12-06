@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Above Average](./practice/sql/above-average) | SQL | Easy | 2026-09-04 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-09-04 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-09-04 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Easy | 2026-09-04 |
+| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-09-04 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-09-04 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-09-02 |
 | [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-09-02 |

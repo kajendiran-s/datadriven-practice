@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Cloud Cost Trend Analysis](./practice/sql/cloud-cost-trend-analysis) | SQL | Medium | 2026-09-07 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Easy | 2026-09-07 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Hard | 2026-09-06 |
-| [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Medium | 2026-09-06 |
+| [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-09-06 |
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-09-06 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-09-06 |
 | [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-09-06 |

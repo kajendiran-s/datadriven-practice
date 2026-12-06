@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-09-23 |
 | [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Hard | 2026-09-22 |
 | [Build Success Rate by Trigger](./practice/sql/build-success-rate-by-trigger) | SQL | Medium | 2026-09-22 |
-| [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Medium | 2026-09-22 |
+| [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-09-22 |
 | [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-09-22 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-09-22 |
 | [The Words That Page Us](./practice/sql/the-words-that-page-us) | SQL | Medium | 2026-09-21 |

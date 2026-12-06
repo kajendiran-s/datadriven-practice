@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Campaign Conversion Window](./practice/sql/campaign-conversion-window) | SQL | Hard | 2026-09-21 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-09-19 |
 | [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Medium | 2026-09-19 |
-| [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Medium | 2026-09-19 |
+| [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Hard | 2026-09-19 |
 | [Campaign Click Rate](./practice/sql/campaign-click-rate) | SQL | Hard | 2026-09-19 |
 | [First Light](./practice/sql/first-light) | SQL | Hard | 2026-09-18 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-09-18 |

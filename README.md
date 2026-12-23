@@ -56,7 +56,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-09-06 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-09-05 |
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-09-04 |
-| [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-09-04 |
+| [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-09-04 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-09-04 |
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-09-04 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-09-04 |

@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 |---|---|---|---|
 | [Below the Peaks](./practice/sql/below-the-peaks) | SQL | Medium | 2026-10-15 |
 | [Point of Entry](./practice/sql/point-of-entry) | SQL | Hard | 2026-10-14 |
-| [Alert Severity](./practice/sql/alert-severity) | SQL | Hard | 2026-10-11 |
+| [Nothing in Between](./practice/sql/nothing-in-between) | SQL | Hard | 2026-10-11 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-10-01 |
 | [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-09-30 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-09-30 |

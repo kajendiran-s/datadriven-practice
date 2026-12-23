@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Alert Severity](./practice/sql/alert-severity) | SQL | Hard | 2026-10-11 |
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-10-01 |
 | [Spending Velocity](./practice/sql/spending-velocity) | SQL | Medium | 2026-09-30 |
-| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-09-30 |
+| [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-09-30 |
 | [Same First and Last Reply Target](./practice/sql/same-first-and-last-reply-target) | SQL | Hard | 2026-09-29 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-09-29 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-09-29 |

@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Time Served](./practice/sql/time-served) | SQL | Medium | 2026-09-09 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-09-09 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-09-09 |
-| [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-09-08 |
+| [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-09-08 |
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-09-08 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-09-07 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-09-07 |

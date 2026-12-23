@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-09-04 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-09-04 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-09-04 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-09-04 |
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-09-04 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-09-04 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-09-02 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-09-02 |

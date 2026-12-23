@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [After the Handshake](./practice/sql/after-the-handshake) | SQL | Hard | 2026-10-01 |
 | [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-09-30 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-09-30 |
-| [Same First and Last Reply Target](./practice/sql/same-first-and-last-reply-target) | SQL | Hard | 2026-09-29 |
+| [Back Where We Started](./practice/sql/back-where-we-started) | SQL | Hard | 2026-09-29 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-09-29 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-09-29 |
 | [Then and Now](./practice/sql/then-and-now) | SQL | Hard | 2026-09-28 |

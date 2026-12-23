@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-09-22 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-09-22 |
 | [The Words That Page Us](./practice/sql/the-words-that-page-us) | SQL | Medium | 2026-09-21 |
-| [Campaign Conversion Window](./practice/sql/campaign-conversion-window) | SQL | Hard | 2026-09-21 |
+| [Seven Days Later](./practice/sql/seven-days-later) | SQL | Hard | 2026-09-21 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-09-19 |
 | [The Quiet Alarms](./practice/sql/the-quiet-alarms) | SQL | Easy | 2026-09-19 |
 | [Average Accuracy by Framework](./practice/sql/average-accuracy-by-framework) | SQL | Hard | 2026-09-19 |

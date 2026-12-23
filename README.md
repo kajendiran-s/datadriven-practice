@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-09-08 |
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-09-08 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-09-07 |
-| [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-09-07 |
+| [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-09-07 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-09-06 |
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-09-06 |
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-09-06 |

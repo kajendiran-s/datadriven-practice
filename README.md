@@ -65,7 +65,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-09-01 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-08-28 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-08-28 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-08-28 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-08-28 |
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-08-28 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-08-28 |
 

@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [First Light](./practice/sql/first-light) | SQL | Hard | 2026-09-18 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-09-18 |
 | [Events by Month Across Years](./practice/sql/events-by-month-across-years) | SQL | Easy | 2026-09-18 |
-| [The Freshest Record](./practice/sql/the-freshest-record) | SQL | Medium | 2026-09-18 |
+| [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-09-18 |
 | [Chain of Command](./practice/sql/chain-of-command) | SQL | Hard | 2026-09-17 |
 | [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Easy | 2026-09-17 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-09-10 |

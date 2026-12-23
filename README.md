@@ -61,7 +61,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-09-04 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-09-04 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-09-02 |
-| [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-09-02 |
+| [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-09-02 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-09-01 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-08-28 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-08-28 |

@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-09-06 |
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-09-06 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-09-06 |
-| [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-09-06 |
+| [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-09-06 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-09-05 |
 | [Above Average](./practice/sql/above-average) | SQL | Medium | 2026-09-04 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-09-04 |

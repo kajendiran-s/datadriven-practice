@@ -52,7 +52,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-09-06 |
 | [The Blind Spot](./practice/sql/the-blind-spot) | SQL | Hard | 2026-09-06 |
 | [Average Spending by Account Status](./practice/sql/average-spending-by-account-status) | SQL | Medium | 2026-09-06 |
-| [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-09-06 |
+| [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-09-06 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-09-06 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-09-05 |
 | [Above the Rest](./practice/sql/above-the-rest) | SQL | Medium | 2026-09-04 |

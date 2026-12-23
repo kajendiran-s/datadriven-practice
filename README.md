@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Easy | 2026-09-22 |
 | [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-09-22 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-09-22 |
-| [High-Rated In-Stock Percentage](./practice/sql/high-rated-in-stock-percentage) | SQL | Easy | 2026-09-22 |
+| [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2026-09-22 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-09-22 |
 | [The Words That Page Us](./practice/sql/the-words-that-page-us) | SQL | Medium | 2026-09-21 |
 | [Seven Days Later](./practice/sql/seven-days-later) | SQL | Hard | 2026-09-21 |

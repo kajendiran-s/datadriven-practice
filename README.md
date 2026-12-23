@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-09-09 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-09-09 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-09-08 |
-| [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-09-08 |
+| [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-09-08 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-09-07 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-09-07 |
 | [The Ninety-Day Comeback](./practice/sql/the-ninety-day-comeback) | SQL | Medium | 2026-09-06 |

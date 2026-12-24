@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-09-23 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-09-23 |
 | [Balance of Arms](./practice/sql/balance-of-arms) | SQL | Hard | 2026-09-23 |
-| [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Easy | 2026-09-22 |
+| [The Quiet Quarter](./practice/sql/the-quiet-quarter) | SQL | Easy | 2026-09-22 |
 | [What Started the Build](./practice/sql/what-started-the-build) | SQL | Easy | 2026-09-22 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-09-22 |
 | [The Good Stuff](./practice/sql/the-good-stuff) | SQL | Easy | 2026-09-22 |

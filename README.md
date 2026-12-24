@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/open_heath_3961), committe
 | [The Usual Months](./practice/sql/the-usual-months) | SQL | Easy | 2026-09-18 |
 | [Heard You the First Time](./practice/sql/heard-you-the-first-time) | SQL | Medium | 2026-09-18 |
 | [Chain of Command](./practice/sql/chain-of-command) | SQL | Hard | 2026-09-17 |
-| [DQ Score Spread](./practice/sql/dq-score-spread) | SQL | Easy | 2026-09-17 |
+| [Good Data, Bad Data](./practice/sql/good-data-bad-data) | SQL | Easy | 2026-09-17 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-09-10 |
 | [Fault Lines](./practice/sql/fault-lines) | SQL | Hard | 2026-09-10 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-09-09 |
